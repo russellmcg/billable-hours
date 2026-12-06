@@ -2,7 +2,7 @@
 
 *A Windows screensaver from Waste of Time Studio.*
 
-We hired a robot to tell time. Behind frosted glass, it wipes the hands off a clock and paints them back on to show your computer's time. By the time it finishes, there's more work. Its contract has been renewed indefinitely.
+I hired a robot to tell time. Behind frosted glass, it wipes the hands off a clock and paints them back on to show your computer's time. By the time it finishes, there's more work. Its contract has been renewed indefinitely.
 
 ## Clock in
 
