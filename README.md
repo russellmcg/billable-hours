@@ -6,8 +6,8 @@ I hired a robot to tell time. Behind frosted glass, it wipes the hands off a clo
 
 ## Clock in
 
-[Download the Windows ZIP](../../releases/latest/download/RobotClock-Windows.zip), extract the whole folder, and double-click `RobotClock.exe`. Press Esc to clock out.
+[Download the Windows ZIP](../../releases/latest/download/BillableHours-Windows.zip), extract the whole folder, and double-click `Billable Hours.exe`. Press Esc to clock out.
 
-To use it as a screensaver, keep the extracted folder together in a permanent location. Right-click `Robot Clock.scr`, choose **Install**, and use **Preview** in Screen Saver Settings to see the robot at work.
+To use it as a screensaver, keep the extracted folder together in a permanent location. Right-click `Billable Hours.scr`, choose **Install**, and use **Preview** in Screen Saver Settings to see the robot at work.
 
 Requires 64-bit Windows 10 or 11 and a DirectX 12 graphics card. Built with Unreal Engine. The packaged build includes usage notes and third-party notices.
